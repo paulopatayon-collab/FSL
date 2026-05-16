@@ -38,6 +38,5 @@ wheels/
 .DS_Store
 Thumbs.db
 
-# Model files (optional - uncomment if models are too large)
-# *.tflite
-# vosk-model-*/
+# Large model files (excluded due to GitHub size limits)
+vosk-model-tl-ph-generic-0.6/
